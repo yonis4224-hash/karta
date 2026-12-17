@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: majlis-alwaraq
+    runtime: static
+    staticPublishPath: ./site
+    buildCommand: ""
