@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#150d14">
 <title>طرنيب وبصرة</title>
 <meta name="claude:search" content="مجلس الورق: لعبة طرنيب وبصرة على طاولة كحلية في غرفة فخمة داكنة، مع ورق القدر الذي يغيّر قانون كل جولة. تلعب ضد الكمبيوتر بثلاث مستويات أو مع أصحابك على نفس الجهاز، مع أنيميشن ثلاثي الأبعاد وأصوات. Arabic card games Tarneeb (trick-taking) and Basra (fishing game) with fate-card modifiers.">
 <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@600;800;900&family=Reem+Kufi:wght@600;700&display=swap" rel="stylesheet">
@@ -296,6 +296,15 @@ button{touch-action:manipulation}
  #myhand .ok:active:not(.sel){translate:0 -8px}
 }
 @media (prefers-reduced-motion:reduce){#toast,#toast.on{transform:translateX(-50%)}}
+.plate{z-index:2;transform:translateZ(40px)}
+#myhand{bottom:calc(1.5vh + env(safe-area-inset-bottom))}
+@media (max-width:760px) and (orientation:portrait){
+ #myhand{bottom:calc(22px + env(safe-area-inset-bottom))}
+ .br .bb{display:none}
+ .br{gap:6px;padding:2px 8px}
+ .br .bn{max-width:none;flex:1}
+ #beads{max-width:46vw}
+}
 </style>
 <div id="wheel" class="ov"></div>
 <div id="orbs" class="ov"></div>
